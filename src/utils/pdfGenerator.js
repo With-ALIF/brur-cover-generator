@@ -180,7 +180,6 @@ export function buildPdf(m, logo, ratio = LOGO_RATIO) {
   };
 
   let y = centered(m.uni, 62, 22, "bold", 155);
-  if (m.dept) y = centered(m.dept, y + 8.5, 14.5, "normal", 155);
 
   doc.setFont("times", "bold");
   doc.setFontSize(20);

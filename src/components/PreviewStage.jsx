@@ -106,7 +106,6 @@ export default function PreviewStage({
             <div className="sheet">
               <img className="logo" alt="BRUR Logo" src={LOGO_PATH} />
               <div className="uni">{UNI}</div>
-              <div className="dep">{ph(deptDisplay, "Department name")}</div>
 
               <div className="dtype">{docTypeTitle}</div>
 
